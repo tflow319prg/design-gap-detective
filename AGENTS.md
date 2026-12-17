@@ -28,3 +28,8 @@ use the editor.
   own key and store it in Secrets.
 - **Secrets.** Lovable manages them. Do not put secret values in the repo.
 <!-- LOVABLE:END -->
+
+## Project rules
+- The portfolio is one page in `src/routes/index.tsx`; sections are in-page anchors, not separate routes. Why: it is a single scrolling page by design.
+- The hero sunset scene is plain CSS in `src/styles.css`, driven by the `--p` scroll variable set on the page root. Why: one variable keeps sky, sun and water in sync.
+- Only links and buttons get hover lift or glow; content cards use the static `surface` utility. Why: hover motion on non-clickable cards reads as a false link.
